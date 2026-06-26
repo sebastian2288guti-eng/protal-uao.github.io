@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal UAO - Datos Personales</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- ============================================
+    HEADER
+    ============================================ -->
+    <header class="topbar">
+
+        <div class="left-header">
+
+            <!-- Botón menú hamburguesa -->
+            <button id="menuBtn" class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Logo UAO - GRANDE -->
+            <div class="logo">
+                <img src="assets/images/logo-uao.png" alt="Logo UAO">
+            </div>
+
+        </div>
+
+        <div class="right-header">
+
+            <!-- Icono birrete PEQUEÑO + texto -->
+            <div class="programa">
+                <img src="assets/images/mk.png" alt="MK" class="programa-icon">
+                INGENIERIA MECATRONICA - PLAN 2021-03
+            </div>
+
+            <!-- Avatar ÚNICO -->
+            <div class="avatar" id="userAvatar">
+                <img src="assets/images/avatar-user.png" alt="Usuario">
+            </div>
+
+        </div>
+
+    </header>
+
+        <!-- ============================================
+    DROPDOWN DEL PERFIL (AVATAR)
+    ============================================ -->
+    <div id="profileDropdown" class="profile-dropdown">
+
+        <!-- Flecha (CSS ::before) -->
+
+        <!-- Primera sección: Avatar + Info -->
+        <div class="profile-header">
+
+            <div class="profile-avatar">
+                <img src="assets/images/avatar-user.png" alt="Foto de perfil">
+            </div>
+
+            <div class="profile-info">
+                <div class="name">SEBASTIAN GUTIERREZ CASTRO</div>
+                <div class="email">sebastian.gut@uao.edu.co</div>
+                <button class="logout" id="logoutBtn">Cerrar sesión</button>
+            </div>
+
+        </div>
+
+        <!-- Separador -->
+        <hr class="profile-divider">
+
+        <!-- Segunda sección: Programa académico -->
+        <div class="profile-program">
+            <div class="icon">
+                <img src="assets/images/mk.png" alt="MK">
+            </div>
+            <span class="text">INGENIERIA MECATRONICA - PLAN 2021-03</span>
+        </div>
+
+    </div>
+
+    <!-- ============================================
+    MEGA MENÚ - Horizontal
+    ============================================ -->
+    <nav id="megaMenu" class="mega-menu">
+
+        <div class="mega-grid">
+
+            <!-- COLUMNA 1 -->
+            <div class="mega-col">
+                <div class="cat-title"><i class="fas fa-home"></i> Inicio</div>
+                <a href="#">Datos personales</a>
+                <a href="#">Actualizar datos contacto</a>
+                <a href="#">Centro de soluciones - CESSA</a>
+                <a href="#">Cambiar de contraseña</a>
+                <a href="#">Actualizar datos vehículo</a>
+
+                <div class="cat-title" style="margin-top:12px;"><i class="fas fa-coins"></i> Servicios Financieros</div>
+                <a href="#">Valor Orden de Matrícula</a>
+                <a href="#">Valor Orden por Otros Derechos Pecuniarios</a>
+                <a href="#">Saldos en Cartera</a>
+                <a href="#">Estado de cuenta detallado</a>
+                <a href="#">Certificados Financieros</a>
+                <a href="#">Otros servicios - CESSA</a>
+
+                <div class="cat-title" style="margin-top:12px;"><i class="fas fa-credit-card"></i> Pagos</div>
+                <a href="#">Pago Certificados Financieros</a>
+                <a href="#">Pago Certificados Académicos</a>
+                <a href="#">Pago Matrícula y/o Saldos de Cartera</a>
+
+                <div class="cat-title" style="margin-top:12px;"><i class="fas fa-university"></i> Icetex</div>
+                <a href="#">Información renovaciones icetex</a>
+                <a href="#">Solicitud renovación icetex</a>
+
+                <div class="cat-title" style="margin-top:12px;"><i class="fas fa-hand-holding-usd"></i> Financiación</div>
+                <a href="#">Solicitud financiación UAO</a>
+            </div>
+
+            <!-- COLUMNA 2 -->
+            <div class="mega-col">
+                <div class="cat-title"><i class="fas fa-graduation-cap"></i> Información Académica</div>
+                <a href="academicos.html">Procesos Académicos</a>
+                <a href="#">Sistema de Prácticas y Trabajo de Grado</a>
+                <a href="#">Pruebas SIEA</a>
+                <a href="#">Servicios Académicos</a>
+                <a href="#">Transferencia Interna</a>
+                <a href="#">Traslado de jornada</a>
+                <a href="#">Solicitud de certificados académicos</a>
+                <a href="#">Solicitud de formalización</a>
+                <a href="#">Cancelaciones Voluntarias</a>
+                <a href="#">Consulta Disponibilidad Salas de Computo</a>
+                <a href="#">Movilidad saliente</a>
+            </div>
+
+            <!-- COLUMNA 3 -->
+            <div class="mega-col">
+                <div class="cat-title"><i class="fas fa-file-alt"></i> Matrícula</div>
+                <a href="#">Proceso de matrícula</a>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ============================================
+    CONTENIDO PRINCIPAL
+    ============================================ -->
+    <main>
+
+        <!-- TÍTULO DE PÁGINA - Con línea roja -->
+        <div class="page-title">
+            <h1>Datos personales</h1>
+        </div>
+
+        <!-- NOMBRE DEL ESTUDIANTE - Centrado, sin tarjeta -->
+        <div class="student-name">
+            <h2>SEBASTIAN GUTIERREZ CASTRO</h2>
+            <p>1109544404 (Tarjeta de identidad)</p>
+        </div>
+
+        <!-- ============================================
+        TARJETA DATOS BÁSICOS
+        ============================================ -->
+        <section class="card">
+
+            <h3>Datos básicos</h3>
+
+            <div class="datos">
+
+                <!-- Avatar - Grande, sin borde rojo, gris -->
+                <div class="foto">
+                    <img src="assets/images/avatar-user.png" alt="Foto de perfil">
+                </div>
+
+                <!-- Información -->
+                <div class="info">
+
+                    <div class="fila">
+                        <span class="label">Fecha de nacimiento:</span>
+                        <span class="valor">Noviembre 09 de 2006</span>
+                    </div>
+
+                    <div class="fila">
+                        <span class="label">Ciudad:</span>
+                        <span class="valor">CALI</span>
+                    </div>
+
+                    <div class="fila">
+                        <span class="label">Género:</span>
+                        <span class="valor">Masculino</span>
+                    </div>
+
+                    <div class="fila">
+                        <span class="label">Dirección:</span>
+                        <span class="valor">AV 6 BIS OESTE 14-71 OESTE</span>
+                    </div>
+
+                    <div class="fila" style="grid-column: 1 / -1;">
+                        <span class="label">Correos:</span>
+                        <span class="valor">
+                            sebastian.gut@uao.edu.co
+                            <span class="separator">|</span>
+                            sebastian2288guti@gmail.com
+                        </span>
+                    </div>
+
+                    <div class="fila" style="grid-column: 1 / -1;">
+                        <span class="label">Teléfonos:</span>
+                        <span class="valor">
+                            3226086969
+                            <span class="separator">|</span>
+                            3226086969
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ============================================
+        ALERTAS - Blancas con borde
+        ============================================ -->
+        <section class="alerta">
+
+            <div class="alert-icon">
+               <!-- DESPUÉS — ambas alertas usan el mismo icono -->
+<div class="alert-icon">i</div>
+            </div>
+
+            <div class="alert-content">
+                <strong>Aviso</strong>
+                <p>
+                    Señor estudiante, si usted cree que sus datos personales no se encuentran actualizados
+                    o presenta alguna inconsistencia por favor descargar el formato adjunto y realizar su
+                    solicitud de actualización o corrección de datos al correo
+                    <a href="mailto:datospersonales@uao.edu.co" class="link">datospersonales@uao.edu.co</a>.
+                    <br>
+                    <a href="#" class="link" style="display:inline-block; margin-top:6px;">
+                        <i class="fas fa-download"></i> Descargar formato de actualización de datos
+                    </a>
+                </p>
+            </div>
+
+        </section>
+
+        <section class="alerta">
+
+            <div class="alert-icon">
+               <!-- DESPUÉS — ambas alertas usan el mismo icono -->
+<div class="alert-icon">i</div>
+            </div>
+
+            <div class="alert-content">
+                <strong>Aviso Actualización Documento SNIES</strong>
+                <p>
+                    Si es mayor de edad y aún está registrado con el número de tarjeta de identidad,
+                    debe enviar un correo electrónico a
+                    <a href="mailto:registroacademico@uao.edu.co" class="link">registroacademico@uao.edu.co</a>,
+                    con la fotocopia de su cédula de ciudadanía, por ambas caras, junto al
+                    <a href="#" class="link">Formato de actualización de documento</a>, para realizar el cambio.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ============================================
+    FOOTER - Gris, 3 columnas
+    ============================================ -->
+    <footer>
+
+        <div class="footer-grid">
+
+            <!-- Columna izquierda -->
+            <div class="footer-left">
+    <ul class="footer-links">
+        <li><a href="#">Portal de servicios (v.26.2.5.0)</a></li>
+        <li>
+            <div class="footer-links-row">
+                <a href="#">Accesibilidad</a>
+                <span class="divider">|</span>
+                <a href="#">Aviso legal y política de privacidad</a>
+            </div>
+        </li>
+    </ul>
+</div>
+
+            <!-- Columna centro -->
+            <div class="footer-center">
+                <div class="footer-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="32" fill="#ffffff" viewBox="0 0 200 32">
+                        <path d="M38.738 5h7.647v28.824h-7.304v-2.304C37.463 33.462 34.914 34.5 32.07 34.5c-6.323 0-10.784-4.265-10.784-10.98V5h7.598v17.108c0 3.284 1.862 5.196 4.804 5.196 3.039 0 5.049-1.961 5.049-5.196V5zm33.58 0h7.206v28.824h-7.206v-2.744C70.357 33.226 67.612 34.5 63.935 34.5c-8.236 0-14.608-6.324-14.608-15 0-8.627 6.372-15 14.608-15 3.333 0 6.226 1.128 8.383 3.334V5zm.197 14.265c0-4.608-3.333-7.942-7.794-7.942-4.363 0-7.745 3.334-7.745 7.942 0 4.656 3.382 7.99 7.745 7.99 4.461 0 7.794-3.333 7.794-7.99m9.856.147c0-8.627 6.569-15 15.196-15s15.147 6.373 15.147 15c0 8.725-6.519 15-15.147 15s-15.196-6.324-15.196-15m22.843 0c0-4.754-3.333-8.039-7.648-8.039-4.412 0-7.696 3.333-7.696 8.039 0 4.657 3.284 7.941 7.696 7.941 4.363 0 7.648-3.284 7.648-7.941"/>
+                    </svg>
+                    <span>Universidad Autónoma de Occidente</span>
+                </div>
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="footer-right">
+                <div class="developby">Desarrollado por UNIVERSITAS XXI</div>
+                <div class="copyright">©2025 Todos los derechos reservados</div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ============================================
+    JAVASCRIPT
+    ============================================ -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

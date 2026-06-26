@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal UAO - Mi Expediente Académico</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/expedente.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ============================================
+    HEADER SUPERIOR
+    ============================================ -->
+    <header class="topbar">
+        <div class="left-header">
+            <button id="menuBtn" class="menu-btn"><i class="fas fa-bars"></i></button>
+            <div class="logo"><img src="assets/images/logo-uao.png" alt="Logo UAO"></div>
+            <span class="portal-title">Portal de servicios</span>
+        </div>
+        <div class="right-header">
+            <div class="language-selector"><span>Español</span><i class="fas fa-chevron-down"></i></div>
+            <button class="help-btn"><i class="fas fa-question-circle"></i></button>
+            <div class="avatar" id="userAvatar"><img src="assets/images/avatar-user.png" alt="Usuario"></div>
+        </div>
+    </header>
+
+    <!-- ===== SIDEBAR ACADÉMICO ===== -->
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <nav id="sidebar" class="sidebar-academic">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo-uao.png" alt="Logo UAO">
+                <span>Portal de servicios</span>
+            </div>
+            <button id="closeSidebar" class="sidebar-close"><i class="fas fa-times"></i></button>
+        </div>
+
+        <div class="sidebar-search">
+            <input type="text" placeholder="Buscar..." class="search-input">
+            <i class="fas fa-search search-icon"></i>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li class="menu-category">Inicio</li>
+            <div class="menu-grid-2col">
+                <div class="menu-item"><i class="fas fa-home"></i><span>Inicio</span></div>
+            </div>
+
+            <li class="menu-category">Estudiante</li>
+            <div class="menu-grid-2col">
+                <div class="menu-item"><i class="fas fa-user"></i><span>Datos personales</span></div>
+                <div class="menu-item"><i class="fas fa-file-alt"></i><span>Mis notas</span></div>
+                <div class="menu-item"><i class="fas fa-file-invoice"></i><span>Resumen de matrícula</span></div>
+                <div class="menu-item"><i class="fas fa-book"></i><span>Asignaturas matriculables</span></div>
+                <div class="menu-item active"><i class="fas fa-folder-open"></i><span>Mi expediente académico</span></div>
+                <div class="menu-item"><i class="fas fa-list"></i><span>Catálogo de asignaturas</span></div>
+                <div class="menu-item"><i class="fas fa-star"></i><span>Evaluación docente</span></div>
+                <div class="menu-item"><i class="fas fa-clock"></i><span>Horario</span></div>
+                <div class="menu-item"><i class="fas fa-calendar-check"></i><span>Citas de matrícula</span></div>
+                <div class="menu-item"><i class="fas fa-door-open"></i><span>Reserva de espacios</span></div>
+            </div>
+
+            <li class="menu-category">Profesor</li>
+            <div class="menu-list">
+                <div class="menu-item"><i class="fas fa-user"></i><span>Datos personales</span></div>
+            </div>
+        </ul>
+    </nav>
+
+    <!-- ============================================
+    DROPDOWN DEL PERFIL
+    ============================================ -->
+    <div id="profileDropdown" class="profile-dropdown">
+        <div class="profile-header">
+            <div class="profile-avatar"><img src="assets/images/avatar-user.png" alt="Perfil"></div>
+            <div class="profile-info">
+                <div class="name">SEBASTIAN GUTIERREZ CASTRO</div>
+                <div class="email">sebastian.gut@uao.edu.co</div>
+                <button class="logout" id="logoutBtn">Cerrar sesión</button>
+            </div>
+        </div>
+        <hr class="profile-divider">
+        <div class="profile-program">
+            <div class="icon"><img src="assets/images/mk.png" alt="MK"></div>
+            <span class="text">INGENIERIA MECATRONICA - PLAN 2021-03</span>
+        </div>
+    </div>
+
+    <!-- ============================================
+    CONTENIDO PRINCIPAL
+    ============================================ -->
+    <main class="main-expediente">
+
+        <div class="expediente-container">
+
+            <!-- ===== TÍTULO ===== -->
+            <div class="expediente-title">
+                <div class="title-line"></div>
+                <h1>Mi expediente académico</h1>
+            </div>
+
+            <!-- ===== PROGRAMA ===== -->
+            <div class="plan-section">
+    <div class="plan-icon">
+        <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M35.735 15.505c0 1.47-2.362 2.555-2.782 3.885-.42 1.33.805 3.64 0 4.778-.805 1.137-3.395.647-4.55 1.505-1.155.857-1.453 3.5-2.835 3.85C24.185 29.873 22.47 28 21 28c-1.47 0-3.22 1.908-4.55 1.47-1.33-.437-1.75-3.027-2.835-3.85-1.085-.822-3.692-.35-4.55-1.505-.857-1.155.438-3.5 0-4.777-.437-1.278-2.8-2.363-2.8-3.833 0-1.47 2.363-2.555 2.783-3.885.42-1.33-.805-3.64 0-4.777.805-1.138 3.395-.665 4.55-1.505 1.155-.84 1.47-3.413 2.852-3.85C17.833 1.05 19.53 2.94 21 2.94c1.47 0 3.22-1.89 4.55-1.452 1.33.437 1.75 3.027 2.835 3.85 1.085.822 3.693.35 4.55 1.505.858 1.155-.437 3.395 0 4.777.438 1.383 2.8 2.38 2.8 3.885z" stroke="#fff" stroke-width="2" stroke-miterlimit="10"/>
+            <path d="M13.825 15.505a7.175 7.175 0 1114.35 0 7.175 7.175 0 01-14.35 0zm-1.277 9.485l-5.25 11.568a.438.438 0 00.472.612l4.725-.805 2.748 4.025a.437.437 0 00.77 0L21 29.015h.175l4.848 11.235a.455.455 0 00.77.088l2.782-3.92 4.55.525a.42.42 0 00.438-.595l-5.11-11.305" stroke="#fff" stroke-width="2" stroke-miterlimit="10"/>
+        </svg>
+    </div>
+    <h2>INGENIERÍA MECATRÓNICA<br><span>PLAN 2021-03</span></h2>
+    <div class="plan-line"></div>
+</div>
+
+            <!-- ===== INFORMACIÓN ACADÉMICA ===== -->
+            <div class="academic-info">
+                <span class="info-item">FACULTAD DE INGENIERÍA Y CIENCIAS BÁSICAS</span>
+                <span class="info-divider">|</span>
+                <span class="info-item">Expediente 466</span>
+                <span class="info-divider">|</span>
+                <span class="info-item">Promedio acumulado 2026-1S</span>
+                <a href="#" class="info-link">(Ver detalle)</a>
+                <span class="badge-abierto">ABIERTO</span>
+            </div>
+
+            <!-- ===== PANEL DE RESUMEN ===== -->
+            <div class="resume-panel">
+                <div class="resume-col">
+                    <div class="resume-number">63</div>
+                    <div class="resume-label">Créditos conseguidos</div>
+                </div>
+                <div class="resume-divider"></div>
+                <div class="resume-col">
+                    <div class="resume-number red">3,6</div>
+                    <div class="resume-label">Promedio Ponderado<br>Semestral Pregrado</div>
+                </div>
+                <div class="resume-divider"></div>
+                <div class="resume-col resume-card">
+                    <div class="resume-card-content">
+                        <div class="resume-card-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <span class="resume-card-text">Generar informe</span>
+                        <div class="resume-card-line"></div>
+                        <div class="resume-card-download">
+                            <i class="fas fa-arrow-down"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== LISTA DE ASIGNATURAS ===== -->
+            <div class="asignaturas-section">
+                <h2 class="section-title">Asignaturas</h2>
+
+                <div id="asignaturasContainer" class="asignaturas-container">
+                    <!-- Las materias se renderizan con JavaScript -->
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ===== BOTÓN VOLVER ARRIBA ===== -->
+        <button id="scrollToTop" class="scroll-top" onclick="scrollToTopFunction()">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+
+    </main>
+
+    <!-- ============================================
+    FOOTER
+    ============================================ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-left">
+                <ul class="footer-links">
+                    <li><a href="#">Portal de servicios (v.26.2.5.0)</a></li>
+                    <li>
+                        <div class="footer-links-row">
+                            <a href="#">Accesibilidad</a>
+                            <span class="divider">|</span>
+                            <a href="#">Aviso legal y política de privacidad</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-center">
+                <div class="footer-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="32" fill="#ffffff" viewBox="0 0 200 32">
+                        <path d="M38.738 5h7.647v28.824h-7.304v-2.304C37.463 33.462 34.914 34.5 32.07 34.5c-6.323 0-10.784-4.265-10.784-10.98V5h7.598v17.108c0 3.284 1.862 5.196 4.804 5.196 3.039 0 5.049-1.961 5.049-5.196V5zm33.58 0h7.206v28.824h-7.206v-2.744C70.357 33.226 67.612 34.5 63.935 34.5c-8.236 0-14.608-6.324-14.608-15 0-8.627 6.372-15 14.608-15 3.333 0 6.226 1.128 8.383 3.334V5zm.197 14.265c0-4.608-3.333-7.942-7.794-7.942-4.363 0-7.745 3.334-7.745 7.942 0 4.656 3.382 7.99 7.745 7.99 4.461 0 7.794-3.333 7.794-7.99m9.856.147c0-8.627 6.569-15 15.196-15s15.147 6.373 15.147 15c0 8.725-6.519 15-15.147 15s-15.196-6.324-15.196-15m22.843 0c0-4.754-3.333-8.039-7.648-8.039-4.412 0-7.696 3.333-7.696 8.039 0 4.657 3.284 7.941 7.696 7.941 4.363 0 7.648-3.284 7.648-7.941"/>
+                    </svg>
+                    <span>Universidad Autónoma de Occidente</span>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="developby">Desarrollado por UNIVERSITAS XXI</div>
+                <div class="copyright">©2026. Todos los derechos reservados</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // ============================================
+        // DATOS DE MATERIAS POR SEMESTRE (desde el archivo)
+        // ============================================
+        const materiasData = {
+            '2026-1S': [
+                {
+                    nombre: 'INGLÉS 3',
+                    codigo: '431202',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.9,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'CÁLCULO II',
+                    codigo: '131253',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 4.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'FISICA I',
+                    codigo: '423216',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 2,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.6,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'LA COMPOSICIÓN LITERARIA COMO ESPEJO DE UNA REALIDAD',
+                    codigo: '423217',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 2,
+                    tipo: 'ELECTIVAS DEL PROGRAMA',
+                    definitiva: 3.5,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'FORMACIÓN PARA UNA CIUDADANIA PLURAL',
+                    codigo: '423256',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'HUMANIDADES',
+                    definitiva: 4.5,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                }, 
+
+                {
+                    nombre: 'INGLÉS 2',
+                    codigo: '431202',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.5,
+                    estado: 'SUPERADA',
+                    convocatorias: 2
+                },
+                {
+                    nombre: 'CÁLCULO I',
+                    codigo: '131228',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 4,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.6,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'PROGRAMACIÓN ORIENTADA A OBJETOS',
+                    codigo: '532268',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'RESOLUCIÓN PACÍFICA DE CONFLICTOS',
+                    codigo: '422247',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'ELECTIVAS DEL PROGRAMA',
+                    definitiva: 3.5,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'LEER Y ESCRIBIR PARA INVESTIGAR',
+                    codigo: '423216',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 2,
+                    tipo: 'ELECTIVAS DEL PROGRAMA',
+                    definitiva: 3.4,
+                    estado: 'SUPERADA',
+                    convocatorias: 2
+                },
+            
+                {
+                    nombre: 'ÁLGEBRA LINEAL',
+                    codigo: '131202',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'DISEÑO CONCEPTUAL',
+                    codigo: '511217',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.8,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'ALGORITMIA Y PROGRAMACIÓN',
+                    codigo: '532268',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'INGLÉS 1',
+                    codigo: '431201',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'FORMACIÓN CIUDADANA II - SOCIEDAD Y ESTADO',
+                    codigo: '423214',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'HUMANIDADES',
+                    definitiva: 3.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+            
+                {
+                    nombre: 'COMUNICACIÓN ORAL Y ESCRITA',
+                    codigo: '131228',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 4,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.6,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'MATEMÁTICAS FUNDAMENTALES',
+                    codigo: '131228',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 4,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.6,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'FUNDAMENTOS DE INGENIERÍA MECATRONICA',
+                    codigo: '511216',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 1,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 4.2,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'DESARROLLO PERSONAL',
+                    codigo: '515215',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 2,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 4.4,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'INTRODUCCIÓN A LA INGENIERÍA',
+                    codigo: '531247',
+                    semestre: 'SEGUNDO SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'OBLIGATORIAS',
+                    definitiva: 3.7,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                },
+                {
+                    nombre: 'FORMACIÓN CIUDADANA I - IDENTIDADES Y PLURALISMO',
+                    codigo: '423213',
+                    semestre: 'PRIMER SEMESTRE DEL AÑO',
+                    creditos: 3,
+                    tipo: 'HUMANIDADES',
+                    definitiva: 3.0,
+                    estado: 'SUPERADA',
+                    convocatorias: 1
+                }
+            ]
+        };
+
+        // ============================================
+        // RENDERIZAR ASIGNATURAS
+        // ============================================
+      
+    function renderAsignaturas(semestre) {
+    const container = document.getElementById('asignaturasContainer');
+    const materias = materiasData[semestre] || [];
+
+    if (materias.length === 0) {
+        container.innerHTML = `
+            <div class="empty-state">
+                <i class="fas fa-book-open"></i>
+                <p>No hay asignaturas registradas para este semestre</p>
+            </div>
+        `;
+        return;
+    }
+
+    let html = '';
+    materias.forEach(materia => {
+        const estadoClass = materia.estado === 'SUPERADA' ? 'superada' :
+                           materia.estado === 'NO SUPERADA' ? 'no-superada' : 'pendiente';
+        const notaDisplay = materia.definitiva !== null ? materia.definitiva : '—';
+
+        let badgeClass = 'badge-obligatorias';
+        if (materia.tipo === 'HUMANIDADES') badgeClass = 'badge-humanidades';
+        else if (materia.tipo === 'ELECTIVAS DEL PROGRAMA') badgeClass = 'badge-electivas';
+
+        html += `
+            <div class="asignatura-item">
+                <div class="asignatura-left">
+                    <div class="asignatura-nombre">
+                        ${materia.nombre} <span class="asignatura-codigo">[${materia.codigo}]</span>
+                    </div>
+                    <div class="asignatura-detalles">
+                        <span><i class="fas fa-calendar"></i> ${materia.semestre} 2026-1S</span>
+                        <span class="detalle-separator">|</span>
+                        <span><i class="fas fa-file"></i> ${materia.creditos} créditos</span>
+                        <span class="detalle-separator">|</span>
+                        <span><i class="fas fa-flag"></i> ${materia.tipo}</span>
+                        <span class="detalle-separator">|</span>
+                        <span><i class="fas fa-calendar-check"></i> Convocatorias agotadas: ${materia.convocatorias}</span>
+                    </div>
+                </div>
+                <div class="asignatura-right">
+                    ${materia.estado !== 'PENDIENTE' ? `<div class="asignatura-nota">${notaDisplay}</div>` : ''}
+                    <div class="asignatura-estado ${estadoClass}">${materia.estado}</div>
+                </div>
+            </div>
+        `;
+    });
+
+    container.innerHTML = html;
+}
+
+    
+         renderAsignaturas('2026-1S');
+
+        // ============================================
+        // BOTÓN VOLVER ARRIBA
+        // ============================================
+        function scrollToTopFunction() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        window.addEventListener('scroll', function() {
+            const btn = document.getElementById('scrollToTop');
+            if (btn) {
+                if (window.scrollY > 300) {
+                    btn.style.display = 'flex';
+                } else {
+                    btn.style.display = 'none';
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>

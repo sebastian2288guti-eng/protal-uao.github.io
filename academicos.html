@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal UAO - Procesos Académicos</title>
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/academicos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="topbar">
+        <div class="left-header">
+            <button id="menuBtn" class="menu-btn"><i class="fas fa-bars"></i></button>
+            <div class="logo"><img src="assets/images/logo-uao.png" alt="Logo UAO"></div>
+            <span class="portal-title">Portal de servicios</span>
+        </div>
+        <div class="right-header">
+            <div class="language-selector"><span>Español</span><i class="fas fa-chevron-down"></i></div>
+            <button class="help-btn"><i class="fas fa-question-circle"></i></button>
+            <div class="avatar" id="userAvatar"><img src="assets/images/avatar-user.png" alt="Usuario"></div>
+        </div>
+    </header>
+
+    <!-- ===== SIDEBAR ACADÉMICO ===== -->
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+    <nav id="sidebar" class="sidebar-academic">
+        <div class="sidebar-header">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo-uao.png" alt="Logo UAO">
+                <span>Portal de servicios</span>
+            </div>
+            <button id="closeSidebar" class="sidebar-close"><i class="fas fa-times"></i></button>
+        </div>
+
+        <div class="sidebar-search">
+            <input type="text" placeholder="Buscar..." class="search-input">
+            <i class="fas fa-search search-icon"></i>
+        </div>
+
+        <ul class="sidebar-menu">
+            <li class="menu-category">Inicio</li>
+            <div class="menu-grid-2col">
+                <div class="menu-item active"><i class="fas fa-home"></i><span>Inicio</span></div>
+            </div>
+
+            <li class="menu-category">Estudiante</li>
+            <div class="menu-grid-2col">
+                <div class="menu-item"><i class="fas fa-user"></i><span>Datos personales</span></div>
+                <div class="menu-item"><i class="fas fa-file-alt"></i><span>Mis notas</span></div>
+                <div class="menu-item"><i class="fas fa-file-invoice"></i><span>Resumen de matrícula</span></div>
+                <div class="menu-item"><i class="fas fa-book"></i><span>Asignaturas matriculables</span></div>
+                <div class="menu-item"><i class="fas fa-folder-open"></i><span>Mi expediente académico</span></div>
+                <div class="menu-item"><i class="fas fa-list"></i><span>Catálogo de asignaturas</span></div>
+                <div class="menu-item"><i class="fas fa-star"></i><span>Evaluación docente</span></div>
+                <div class="menu-item"><i class="fas fa-clock"></i><span>Horario</span></div>
+                <div class="menu-item"><i class="fas fa-calendar-check"></i><span>Citas de matrícula</span></div>
+                <div class="menu-item"><i class="fas fa-door-open"></i><span>Reserva de espacios</span></div>
+            </div>
+
+            <li class="menu-category">Profesor</li>
+            <div class="menu-list">
+                <div class="menu-item"><i class="fas fa-user"></i><span>Datos personales</span></div>
+            </div>
+        </ul>
+    </nav>
+
+    <!-- ===== DROPDOWN DEL PERFIL ===== -->
+    <div id="profileDropdown" class="profile-dropdown">
+        <div class="profile-header">
+            <div class="profile-avatar"><img src="assets/images/avatar-user.png" alt="Perfil"></div>
+            <div class="profile-info">
+                <div class="name">SEBASTIAN GUTIERREZ CASTRO</div>
+                <div class="email">sebastian.gut@uao.edu.co</div>
+                <button class="logout" id="logoutBtn">Cerrar sesión</button>
+            </div>
+        </div>
+        <hr class="profile-divider">
+        <div class="profile-program">
+            <div class="icon"><img src="assets/images/mk.png" alt="MK"></div>
+            <span class="text">INGENIERIA MECATRONICA - PLAN 2021-03</span>
+        </div>
+    </div>
+     
+    <!-- ============================================
+    CONTENIDO PRINCIPAL
+    ============================================ -->
+    <main class="main-academic">
+
+        <!-- SALUDO -->
+        <div class="greeting">
+            <h1>Buenos días, Sebastian</h1>
+            <div class="greeting-line"></div>
+        </div>
+
+        <!-- UAO PORTAL -->
+        <section class="section-portal">
+            <div class="section-header">
+                <h2>UAO Portal</h2>
+                <a href="#" class="see-more">Ver más →</a>
+            </div>
+        </section>
+
+        <!-- NOTICIAS -->
+        <div class="news-grid">
+            <!-- Tarjeta 1 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="assets/images/noticia1.jpg" alt="Noticia 1">
+                </div>
+                <div class="news-date">18 de junio</div>
+                <h3 class="news-title">La UAO fortalece la conexión universidad-empresa con el Networking de Prácticas 2026-1</h3>
+                <p class="news-description">Cuando sumamos voluntades, multiplicamos impacto: así lo vivimos en la UAO. Con el propósito de fortalecer la relación con el sector empresarial.</p>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="assets/images/noticia2.jpg" alt="Noticia 2">
+                </div>
+                <div class="news-date">18 de junio</div>
+                <h3 class="news-title">La UAO sigue evolucionando: conoce nuevos directores de posgrados</h3>
+                <p class="news-description">Comunidad UAO, seguimos construyendo juntos una experiencia académica que transforma con conocimiento.</p>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="assets/images/noticia3.jpg" alt="Noticia 3">
+                </div>
+                <div class="news-date">17 de junio</div>
+                <h3 class="news-title">¡Queremos seguir construyendo experiencias de bienestar que conecten contigo!</h3>
+                <p class="news-description">Te invitamos a responder esta encuesta. La información es completamente anónima y confidencial.</p>
+            </div>
+        </div>
+
+        <!-- EVENTOS -->
+        <section class="section-events">
+            <div class="section-header">
+                <h2>Eventos</h2>
+                <a href="#" class="see-more">Ver más →</a>
+            </div>
+            <div class="empty-state">
+                <p>Aún no tienes</p>
+            </div>
+        </section>
+
+        <!-- ESTUDIANTE - Accesos Rápidos -->
+        <section class="section-student">
+            <div class="section-header">
+                <h2>Estudiante</h2>
+            </div>
+            <div class="quick-access-grid">
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-user"></i></div>
+                    <span>Datos personales</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-file-alt"></i></div>
+                    <span>Mis notas</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-file-invoice"></i></div>
+                    <span>Resumen de matrícula</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-book"></i></div>
+                    <span>Asignaturas matriculables</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-folder-open"></i></div>
+                    <span>Mi expediente académico</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-list"></i></div>
+                    <span>Catálogo de asignaturas</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-star"></i></div>
+                    <span>Evaluación docente</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-clock"></i></div>
+                    <span>Horario</span>
+                </div>
+                <div class="quick-card">
+                    <div class="quick-icon"><i class="fas fa-calendar-check"></i></div>
+                    <span>Citas de matrícula</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- HORARIO -->
+        <section class="section-schedule">
+            <div class="section-header">
+                <h2>Horario</h2>
+                <a href="#" class="see-more">Ver más →</a>
+            </div>
+            <div class="empty-state">
+                <p>Sin planes a la vista</p>
+            </div>
+        </section>
+
+      <!-- MIS NOTAS -->
+<section class="section-notes">
+    <div class="section-header">
+        <h2><i class="fas fa-award"></i> Mis notas</h2>
+        <a href="#" class="see-more">Ver más <i class="fas fa-chevron-right"></i></a>
+    </div>
+    <div class="notes-program">INGENIERIA MECATRONICA - PLAN 2021-03</div>
+
+    <div class="notes-scroll">
+        <div class="note-card">
+            <div class="note-card-top">
+                <div class="note-name">INGLES 3</div>
+                <div class="note-period">PRIMER SEMESTRE DEL AÑO</div>
+            </div>
+            <div class="note-card-bottom">
+                <div class="note-grade">3,4</div>
+                <div class="note-status superada">SUPERADA</div>
+            </div>
+        </div>
+
+        <div class="note-card">
+            <div class="note-card-top">
+                <div class="note-name">CÁLCULO II</div>
+                <div class="note-period">PRIMER SEMESTRE DEL AÑO</div>
+            </div>
+            <div class="note-card-bottom">
+                <div class="note-grade">4,5</div>
+                <div class="note-status superada">SUPERADA</div>
+            </div>
+        </div>
+
+        <div class="note-card">
+            <div class="note-card-top">
+                <div class="note-name">FISICA I</div>
+                <div class="note-period">PRIMER SEMESTRE DEL AÑO</div>
+            </div>
+            <div class="note-card-bottom">
+                <div class="note-grade">3,5</div>
+                <div class="note-status superada">SUPERADA</div>
+            </div>
+        </div>
+
+        <div class="note-card">
+            <div class="note-card-top">
+                <div class="note-name">LA COMPOSICIÓN LITERARIA COMO...</div>
+                <div class="note-period">PRIMER SEMESTRE DEL AÑO</div>
+            </div>
+            <div class="note-card-bottom">
+                <div class="note-grade">3,5</div>
+                <div class="note-status superada">SUPERADA</div>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- CITAS DE MATRÍCULA -->
+        <section class="section-appointments">
+            <div class="section-header">
+                <h2>Citas de matrícula</h2>
+                <a href="#" class="see-more">Ver más →</a>
+            </div>
+            <div class="empty-state">
+                <p>Sin citas a la vista</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="footer-grid">
+           <div class="footer-left">
+    <ul class="footer-links">
+        <li><a href="#">Portal de servicios (v.26.2.5.0)</a></li>
+        <li>
+            <div class="footer-links-row">
+                <a href="#">Accesibilidad</a>
+                <span class="divider">|</span>
+                <a href="#">Aviso legal y política de privacidad</a>
+            </div>
+        </li>
+    </ul>
+</div>
+       
+            <div class="footer-center">
+                <div class="footer-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="32" fill="#ffffff" viewBox="0 0 200 32"><path d="M38.738 5h7.647v28.824h-7.304v-2.304C37.463 33.462 34.914 34.5 32.07 34.5c-6.323 0-10.784-4.265-10.784-10.98V5h7.598v17.108c0 3.284 1.862 5.196 4.804 5.196 3.039 0 5.049-1.961 5.049-5.196V5zm33.58 0h7.206v28.824h-7.206v-2.744C70.357 33.226 67.612 34.5 63.935 34.5c-8.236 0-14.608-6.324-14.608-15 0-8.627 6.372-15 14.608-15 3.333 0 6.226 1.128 8.383 3.334V5zm.197 14.265c0-4.608-3.333-7.942-7.794-7.942-4.363 0-7.745 3.334-7.745 7.942 0 4.656 3.382 7.99 7.745 7.99 4.461 0 7.794-3.333 7.794-7.99m9.856.147c0-8.627 6.569-15 15.196-15s15.147 6.373 15.147 15c0 8.725-6.519 15-15.147 15s-15.196-6.324-15.196-15m22.843 0c0-4.754-3.333-8.039-7.648-8.039-4.412 0-7.696 3.333-7.696 8.039 0 4.657 3.284 7.941 7.696 7.941 4.363 0 7.648-3.284 7.648-7.941"/></svg>
+                    <span>Universidad Autónoma de Occidente</span>
+                </div>
+            </div>
+            <div class="footer-right">
+                <div class="developby">Desarrollado por UNIVERSITAS XXI</div>
+                <div class="copyright">©2026. Todos los derechos reservados</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

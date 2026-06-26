@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iniciar sesión - </title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  .topbar {
+    padding: 16px 24px;
+  }
+  .topbar .brand {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .brand .squares {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    width: 20px;
+    height: 20px;
+    gap: 2px;
+  }
+  .brand .squares span:nth-child(1) { background:#F25022; }
+  .brand .squares span:nth-child(2) { background:#7FBA00; }
+  .brand .squares span:nth-child(3) { background:#00A4EF; }
+  .brand .squares span:nth-child(4) { background:#FFB900; }
+
+  .main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 380px;
+    border: 1px solid #d6d6d6;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.13);
+    padding: 44px 44px 36px 44px;
+    position: relative;
+  }
+
+  .login-card h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #1a1a1a;
+  }
+
+  .login-card .subtitle {
+    font-size: 15px;
+    color: #1a1a1a;
+    margin: 0 0 20px 0;
+  }
+
+  .field {
+    margin-bottom: 4px;
+  }
+
+  .field input {
+    width: 100%;
+    padding: 9px 1px;
+    font-size: 15px;
+    border: none;
+    border-bottom: 1px solid #666;
+    outline: none;
+    font-family: inherit;
+    background: transparent;
+  }
+
+  .field input:focus {
+    border-bottom: 2px solid #0067b8;
+  }
+
+  .field input.error {
+    border-bottom: 2px solid #d13438;
+  }
+
+  .error-msg {
+    color: #d13438;
+    font-size: 13px;
+    margin: 6px 0 0 0;
+    display: none;
+  }
+
+  .error-msg.show { display: block; }
+
+  .no-account {
+    margin-top: 14px;
+    font-size: 13px;
+  }
+
+  .no-account a {
+    color: #0067b8;
+    text-decoration: none;
+  }
+
+  .no-account a:hover { text-decoration: underline; }
+
+  .options-link {
+    margin-top: 14px;
+    font-size: 13px;
+  }
+
+  .options-link a {
+    color: #0067b8;
+    text-decoration: none;
+  }
+
+  .options-link a:hover { text-decoration: underline; }
+
+  .actions {
+    margin-top: 32px;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .btn-primary {
+    background: #0067b8;
+    color: #fff;
+    border: none;
+    padding: 7px 28px;
+    font-size: 15px;
+    cursor: pointer;
+    min-width: 100px;
+  }
+
+  .btn-primary:hover { background: #005a9e; }
+  .btn-primary:disabled { background: #c8c8c8; cursor: not-allowed; }
+
+  .user-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    color: #1a1a1a;
+  }
+
+  .user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #0067b8;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  .back-link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #1a1a1a;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .back-link:hover { text-decoration: underline; }
+
+  .footer {
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #1a1a1a;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-links a {
+    color: #1a1a1a;
+    text-decoration: none;
+  }
+
+  .footer-links a:hover { text-decoration: underline; }
+
+  .step { display: none; }
+  .step.active { display: block; }
+
+  .demo-banner {
+    background: #fff4ce;
+    border: 1px solid #e8c840;
+    padding: 8px 12px;
+    font-size: 12px;
+    color: #6b5800;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+
+  .success-screen {
+    text-align: center;
+  }
+
+  .success-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #107c10;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px auto;
+    font-size: 28px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="brand">
+      <span class="squares"><span></span><span></span><span></span><span></span></span>
+      Microsoft
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="login-card">
+
+
+      <!-- PASO 1: USUARIO -->
+      <div id="step1" class="step active">
+        <h1>Iniciar sesión</h1>
+        <p class="subtitle">para continuar </p>
+
+        <div class="field">
+          <input type="text" id="usuarioInput" placeholder="Correo, teléfono o Skype" autocomplete="off">
+        </div>
+        <p class="error-msg" id="errorUsuario">Ese nombre de usuario no existe. Vuelve a intentarlo o usa otra cuenta.</p>
+
+        <p class="no-account">¿No tiene una cuenta? <a href="#" onclick="return false;">Crear una</a></p>
+
+        <div class="actions">
+          <button class="btn-primary" onclick="validarUsuario()">Siguiente</button>
+        </div>
+      </div>
+
+      <!-- PASO 2: CONTRASEÑA -->
+      <div id="step2" class="step">
+        <h1>Escriba su contraseña</h1>
+
+        <div class="user-display">
+          <div class="user-avatar" id="avatarLetra">U</div>
+          <span id="usuarioMostrado"></span>
+        </div>
+
+        <div class="field">
+          <input type="password" id="passwordInput" placeholder="Contraseña" autocomplete="off">
+        </div>
+        <p class="error-msg" id="errorPassword">La contraseña es incorrecta. Vuelva a intentarlo.</p>
+
+        <p class="options-link"><a href="#" onclick="return false;">¿Olvidó su contraseña?</a></p>
+
+        <div class="actions">
+          <button class="back-link" onclick="volverPaso1()">Atrás</button>
+          <button class="btn-primary" onclick="validarPassword()">Iniciar sesión</button>
+        </div>
+      </div>
+
+      <!-- PASO 3: ÉXITO -->
+      <div id="step3" class="step success-screen">
+        <div class="success-icon">✓</div>
+        <h1>Sesión iniciada</h1>
+        <p class="subtitle">Has iniciado sesión correctamente</p>
+        <div class="actions" style="justify-content:center;">
+          <button class="btn-primary" onclick="reiniciar()">Volver a empezar</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>© 2026 Microsoft</div>
+    <div class="footer-links">
+      <a href="#" onclick="return false;">Aviso de privacidad</a>
+      <a href="#" onclick="return false;">Términos de uso</a>
+    </div>
+  </div>
+
+  <script>
+    // Credenciales de prueba GENÉRICAS (solo para demostración, no son reales)
+    const USUARIO_VALIDO = "sebastian.gut@uao.edu.co";
+    const PASSWORD_VALIDO = "1109544404";
+
+    function mostrarPaso(id) {
+      document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+
+    function validarUsuario() {
+      const input = document.getElementById('usuarioInput');
+      const error = document.getElementById('errorUsuario');
+      const valor = input.value.trim();
+
+      if (valor.toLowerCase() !== USUARIO_VALIDO) {
+        input.classList.add('error');
+        error.classList.add('show');
+        return;
+      }
+
+      input.classList.remove('error');
+      error.classList.remove('show');
+
+      document.getElementById('usuarioMostrado').textContent = valor;
+      document.getElementById('avatarLetra').textContent = valor.charAt(0).toUpperCase();
+
+      mostrarPaso('step2');
+    }
+
+    function validarPassword() {
+      const input = document.getElementById('passwordInput');
+      const error = document.getElementById('errorPassword');
+
+      if (input.value !== PASSWORD_VALIDO) {
+        input.classList.add('error');
+        error.classList.add('show');
+        return;
+      }
+
+      input.classList.remove('error');
+      error.classList.remove('show');
+
+      // Login exitoso (simulado): redirige a la página principal
+      window.location.href = "portal.html";
+    }
+
+    function volverPaso1() {
+      mostrarPaso('step1');
+    }
+
+    function reiniciar() {
+      document.getElementById('usuarioInput').value = '';
+      document.getElementById('passwordInput').value = '';
+      document.getElementById('errorUsuario').classList.remove('show');
+      document.getElementById('errorPassword').classList.remove('show');
+      mostrarPaso('step1');
+    }
+
+    document.getElementById('usuarioInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') validarUsuario();
+    });
+    document.getElementById('passwordInput').addEventListener('keydown', e => {
+      if (e.key === 'Enter') validarPassword();
+    });
+  </script>
+
+</body>
+</html>
